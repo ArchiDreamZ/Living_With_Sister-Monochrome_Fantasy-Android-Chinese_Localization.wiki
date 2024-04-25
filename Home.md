@@ -1,1 +1,5 @@
-Welcome to the Living_With_Sister-Monochrome_Fantasy-Android-Chinese_localization wiki!
+欢迎来到本仓库的 wiki!
+
+该Wiki会整理妹相随所有相关的链接，并且进行简单介绍。
+
+请使用右侧的“目录”来浏览各类链接。
