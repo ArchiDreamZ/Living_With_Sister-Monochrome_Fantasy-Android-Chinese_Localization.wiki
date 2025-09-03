@@ -1,4 +1,4 @@
-# My menu
+# 目录
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
