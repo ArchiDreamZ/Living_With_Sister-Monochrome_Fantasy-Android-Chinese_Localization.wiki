@@ -1,6 +1,7 @@
 # 目录
 * [Home][home]
 * [妹相随各汉化版本汇总][妹相随各汉化版本汇总]
+* [汉化相关技术工具][汉化相关技术工具]
 * [汉化相关技术问题][汉化相关技术问题]
 
 [home]: https://github.com/ArchiDreamZ/Living_With_Sister-Monochrome_Fantasy-Android-Chinese_Localization/wiki
